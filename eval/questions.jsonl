@@ -1,0 +1,30 @@
+{"id": "cors", "input": "My frontend on another port is blocked by the browser when it calls the API. How do I allow it?", "expected": "CORSMiddleware", "pages": ["tutorial/cors.md"]}
+{"id": "upload", "input": "How do I accept a large file from a user without loading it all into memory?", "expected": "UploadFile", "pages": ["tutorial/request-files.md"]}
+{"id": "background", "input": "Send an email after returning the response", "expected": "BackgroundTasks", "pages": ["tutorial/background-tasks.md"]}
+{"id": "not-found", "input": "Return a 404 when an item doesn't exist", "expected": "HTTPException", "pages": ["tutorial/handling-errors.md"]}
+{"id": "hide-fields", "input": "Stop the password from being included in what the endpoint sends back", "expected": ["response_model", "return type"], "pages": ["tutorial/response-model.md", "tutorial/extra-models.md"]}
+{"id": "startup", "input": "Load a machine learning model once before the app starts taking requests", "expected": "lifespan", "pages": ["advanced/lifespan.md"]}
+{"id": "websocket", "input": "Two-way real-time messages between browser and server", "expected": "WebSocket", "pages": ["advanced/websockets.md"]}
+{"id": "test-override", "input": "Replace a dependency with a fake one in tests", "expected": "dependency_overrides", "pages": ["advanced/testing-dependencies.md"]}
+{"id": "test-client", "input": "How do I write tests for my endpoints?", "expected": "TestClient", "pages": ["tutorial/testing.md"]}
+{"id": "env-settings", "input": "Read configuration such as API keys from environment variables", "expected": ["BaseSettings", "pydantic-settings"], "pages": ["advanced/settings.md", "environment-variables.md"]}
+{"id": "split-files", "input": "Organise a large project across several files", "expected": "APIRouter", "pages": ["tutorial/bigger-applications.md"]}
+{"id": "jwt", "input": "Log in with a password and get an expiring signed token", "expected": "JWT", "pages": ["tutorial/security/oauth2-jwt.md"]}
+{"id": "async-def", "input": "Should I write async def or plain def for my function?", "expected": ["await", "threadpool"], "pages": ["async.md"]}
+{"id": "docker", "input": "Package the app in a container image", "expected": "Dockerfile", "pages": ["deployment/docker.md"]}
+{"id": "proxy-prefix", "input": "The app is behind Nginx under /api/v1 and the docs page can't find the schema", "expected": "root_path", "pages": ["advanced/behind-a-proxy.md"]}
+{"id": "disable-docs", "input": "Turn off the interactive documentation pages in production", "expected": ["docs_url", "openapi_url"], "pages": ["tutorial/metadata.md", "how-to/conditional-openapi.md"]}
+{"id": "db-session", "input": "Open a database session for each request and close it afterwards", "expected": "yield", "pages": ["tutorial/dependencies/dependencies-with-yield.md", "tutorial/sql-databases.md"]}
+{"id": "form", "input": "Receive HTML form fields instead of JSON", "expected": "Form", "pages": ["tutorial/request-forms.md"]}
+{"id": "timing-header", "input": "Add a header with the processing time to every response", "expected": "middleware", "pages": ["tutorial/middleware.md"]}
+{"id": "static", "input": "Serve images and CSS from a folder", "expected": "StaticFiles", "pages": ["tutorial/static-files.md"]}
+{"id": "partial-update", "input": "Update only the fields the client actually sent", "expected": "exclude_unset", "pages": ["tutorial/body-updates.md"]}
+{"id": "enum-path", "input": "Only allow a fixed set of values in the URL path", "expected": "Enum", "pages": ["tutorial/path-params.md"]}
+{"id": "list-query", "input": "Accept the same query parameter several times as a list", "expected": "Query", "pages": ["tutorial/query-params-str-validations.md"]}
+{"id": "streaming", "input": "Send a big response piece by piece as it is generated", "expected": "StreamingResponse", "pages": ["advanced/custom-response.md", "advanced/stream-data.md"]}
+{"id": "workers", "input": "Use all CPU cores by running several processes", "expected": "workers", "pages": ["deployment/server-workers.md"]}
+{"id": "templates", "input": "Render HTML pages with Jinja", "expected": "Jinja2Templates", "pages": ["advanced/templates.md"]}
+{"id": "set-cookie", "input": "Set a cookie in the reply", "expected": "set_cookie", "pages": ["advanced/response-cookies.md"]}
+{"id": "status-code", "input": "Respond with 201 when something is created", "expected": "status_code", "pages": ["tutorial/response-status-code.md"]}
+{"id": "basic-auth", "input": "Protect a page with the browser's username and password popup", "expected": "HTTPBasic", "pages": ["advanced/security/http-basic-auth.md"]}
+{"id": "sub-app", "input": "Attach a completely separate app under a path", "expected": "mount", "pages": ["advanced/sub-applications.md"]}
